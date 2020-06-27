@@ -1,1 +1,7 @@
-Welcome to the ScriptAgent4MindustryExt wiki!
+欢迎来到 ScriptAgent4MindustryExt 插件 wiki!  
+This Plugin is in Chinese mainly!(If you has any question,please open an issues)
+
+本Wiki分为3个部分
+* 用户使用教程
+* 开发者教程
+* 仓库内已有脚本介绍
